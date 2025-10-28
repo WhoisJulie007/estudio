@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica de Examen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Practica para tu Examen</h1>
+        <div class="controles">
+            <label for="tipo-pregunta">Elige el tipo de pregunta:</label>
+            <select id="tipo-pregunta">
+                <option value="opcion_multiple">Opción Múltiple (Networking)</option>
+                <option value="abiertas">Abiertas (Todos los Capítulos)</option>
+                <option value="relacionar">Relacionar Columnas (Cap. 4, 5, 7)</option>
+                <option value="completar">Completar Frase (Cap. 6, 8, Coop.)</option>
+            </select>
+            <button id="btn-iniciar">Cargar Preguntas</button>
+        </div>
+        
+        <div id="quiz-area" class="hidden">
+            <div id="pregunta-container">
+                <p id="pregunta-texto"></p>
+                <p id="instrucciones-texto"></p>
+            </div>
+            
+            <div id="opciones-container" class="hidden">
+                </div>
+            
+            <div id="respuesta-abierta-container" class="hidden">
+                <button id="btn-mostrar-respuesta">Mostrar Respuesta</button>
+                <p id="respuesta-texto" class="hidden"></p>
+            </div>
+
+            <div id="relacionar-container" class="hidden">
+                <div class="columnas-relacionar">
+                    <div id="columna-a" class="columna">
+                        </div>
+                    <div id="columna-b" class="columna">
+                        </div>
+                </div>
+                <button id="btn-revisar-relacion">Revisar Respuestas</button>
+            </div>
+
+            <div id="completar-container" class="hidden">
+                <div id="banco-respuestas">
+                    </div>
+                <div id="frases-completar">
+                    </div>
+                <button id="btn-revisar-completar">Revisar Respuestas</button>
+            </div>
+            
+            <p id="feedback" class="hidden"></p>
+            <button id="btn-siguiente" class="hidden">Siguiente Pregunta</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

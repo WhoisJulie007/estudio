@@ -1,0 +1,92 @@
+[
+  {
+    "pregunta": "¿Qué es el Networking?",
+    "opciones": [
+      { "texto": "Un evento puntual para intercambiar tarjetas de presentación.", "esCorrecta": false },
+      { "texto": "La práctica de crear y mantener una red de contactos profesionales con el fin de compartir información, oportunidades y conocimientos.", "esCorrecta": true },
+      { "texto": "El proceso de conseguir inversores exclusivamente para el propio negocio.", "esCorrecta": false },
+      { "texto": "La labor de actualizar una agenda digital de contactos.", "esCorrecta": false }
+    ]
+  },
+  {
+    "pregunta": "Según el dato citado de LinkedIn, ¿qué porcentaje de los empleos se consiguen a través de contactos, y no solo por currículum?",
+    "opciones": [
+      { "texto": "50%", "esCorrecta": false },
+      { "texto": "70%", "esCorrecta": false },
+      { "texto": "85%", "esCorrecta": true },
+      { "texto": "95%", "esCorrecta": false }
+    ]
+  },
+  {
+    "pregunta": "¿Cuál de los siguientes tipos de contactos corresponde al Networking Estratégico?",
+    "opciones": [
+      { "texto": "Colegas, jefes y reclutadores.", "esCorrecta": false },
+      { "texto": "Compañeros de equipo y proveedores.", "esCorrecta": false },
+      { "texto": "Contactos cercanos como familia y amigos.", "esCorrecta": false },
+      { "texto": "Mentores y líderes empresariales.", "esCorrecta": true }
+    ]
+  },
+  {
+    "pregunta": "¿Qué elemento crucial en el proceso de construcción de relaciones de Networking debe evitarse, ya que los vínculos deben ser genuinos?",
+    "opciones": [
+      { "texto": "Ofrecer ayuda sin esperar retorno inmediato.", "esCorrecta": false },
+      { "texto": "Mostrar interés auténtico.", "esCorrecta": false },
+      { "texto": "Intercambiar valor de forma bidireccional.", "esCorrecta": false },
+      { "texto": "Esperar un retorno inmediato de la ayuda ofrecida.", "esCorrecta": true }
+    ]
+  },
+  {
+    "pregunta": "Además de potenciar la marca personal, ¿cuál es otra aplicación correcta del Networking?",
+    "opciones": [
+      { "texto": "Conocer a otros profesionales del área para recibir consejos.", "esCorrecta": false },
+      { "texto": "Actualizar continuamente las redes de contactos y desarrollar talentos sociales.", "esCorrecta": true },
+      { "texto": "Reflexionar sobre las metas a corto y mediano plazo.", "esCorrecta": false },
+      { "texto": "Conseguir inversores para un negocio.", "esCorrecta": false }
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es uno de los objetivos principales del Networking en relación con el desarrollo de negocios?",
+    "opciones": [
+      { "texto": "Actualizar exclusivamente la agenda analógica de contactos.", "esCorrecta": false },
+      { "texto": "Limitar la información para mantener una ventaja competitiva.", "esCorrecta": false },
+      { "texto": "Conseguir socios, inversores o empleados para el propio negocio.", "esCorrecta": true },
+      { "texto": "Participar únicamente en after-office sin buscar objetivos claros.", "esCorrecta": false }
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de Networking se centra en las relaciones con las personas con las que se trabaja día a día, como compañeros de equipo y proveedores?",
+    "opciones": [
+      { "texto": "Estratégico.", "esCorrecta": false },
+      { "texto": "Profesional.", "esCorrecta": false },
+      { "texto": "Personal.", "esCorrecta": false },
+      { "texto": "Operativo.", "esCorrecta": true }
+    ]
+  },
+  {
+    "pregunta": "En la aplicación correcta del Networking, ¿qué habilidad social se menciona como clave, junto con saber comunicarse y tener liderazgo, para expandir los contactos?",
+    "opciones": [
+      { "texto": "Saber escuchar.", "esCorrecta": true },
+      { "texto": "Ser recíproco en el afecto.", "esCorrecta": false },
+      { "texto": "Suscribirse a clubes especializados.", "esCorrecta": false },
+      { "texto": "Preparar un 'elevator pitch' detallado.", "esCorrecta": false }
+    ]
+  },
+  {
+    "pregunta": "Dentro del proceso orgánico del Networking, la etapa de 'Intercambio de Valor' se caracteriza por un flujo de compartir información, conocimientos y apoyo que es:",
+    "opciones": [
+      { "texto": "Limitado a los contactos cercanos.", "esCorrecta": false },
+      { "texto": "Unidireccional.", "esCorrecta": false },
+      { "texto": "Bidireccional.", "esCorrecta": true },
+      { "texto": "Solo útil al inicio de la relación.", "esCorrecta": false }
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la relación esencial entre el Networking y la carrera de Ingeniería en Sistemas y Negocios Digitales (ISND)?",
+    "opciones": [
+      { "texto": "Facilita la actualización de los perfiles en redes sociales de trabajo.", "esCorrecta": false },
+      { "texto": "Permite que los sistemas y plataformas empresariales se comuniquen entre sí, uniendo el mundo tecnológico con el empresarial.", "esCorrecta": true },
+      { "texto": "Es un proceso orgánico que requiere identificar líderes de la industria.", "esCorrecta": false },
+      { "texto": "Su impacto verdadero depende de equilibrar el mérito personal con el esfuerzo.", "esCorrecta": false }
+    ]
+  }
+]

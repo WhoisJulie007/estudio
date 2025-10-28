@@ -1,0 +1,40 @@
+[
+  {
+    "pregunta": "Completa las frases usando las palabras del banco de respuestas.",
+    "instrucciones": "Arrastra la palabra correcta del banco a cada espacio vacío.",
+    "banco": [
+      "Economías de alcance",
+      "Poder de mercado",
+      "Estrategia global",
+      "Estrategia multinacional",
+      "Joint Venture",
+      "Colusión"
+    ],
+    "frases": [
+      {
+        "texto": "La [...] prioriza la adaptación local de los productos.",
+        "respuesta": "Estrategia multinacional"
+      },
+      {
+        "texto": "Las [...] se refieren al ahorro de costos al compartir recursos entre negocios de una corporación.",
+        "respuesta": "Economías de alcance"
+      },
+      {
+        "texto": "Un [...] es cuando dos empresas crean una nueva empresa independiente para un proyecto común.",
+        "respuesta": "Joint Venture"
+      },
+      {
+        "texto": "La [...] busca la estandarización y eficiencia de costos a nivel mundial.",
+        "respuesta": "Estrategia global"
+      },
+      {
+        "texto": "Cuando las empresas se coordinan (ilegalmente) para reducir la competencia, se llama [...].",
+        "respuesta": "Colusión"
+      },
+      {
+        "texto": "El [...] se presenta cuando una compañía puede vender a precios superiores a la competencia.",
+        "respuesta": "Poder de mercado"
+      }
+    ]
+  }
+]

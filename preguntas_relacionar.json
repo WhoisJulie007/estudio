@@ -1,0 +1,38 @@
+[
+  {
+    "pregunta": "Relaciona los conceptos (Columna A) con sus definiciones (Columna B).",
+    "instrucciones": "Arrastra los conceptos de la Columna A para que queden alineados con su definición correcta en la Columna B y presiona 'Revisar'.",
+    "conceptos": [
+      { "id": "1", "texto": "Liderazgo en Costos (Cap. 4)" },
+      { "id": "2", "texto": "Diferenciación (Cap. 4)" },
+      { "id": "3", "texto": "Rivalidad Competitiva (Cap. 5)" },
+      { "id": "4", "texto": "Acciones Tácticas (Cap. 5)" },
+      { "id": "5", "texto": "Adquisición Horizontal (Cap. 7)" }
+    ],
+    "definiciones": [
+      { "id": "1", "texto": "Producir a menor costo que los competidores y vender a precios más bajos." },
+      { "id": "2", "texto": "Crear productos o servicios únicos que los clientes valoren." },
+      { "id": "3", "texto": "Lucha entre empresas por una posición favorable en el mercado." },
+      { "id": "4", "texto": "Movimientos menores, como bajar precios o lanzar promociones." },
+      { "id": "5", "texto": "Compra de una empresa que compite en el mismo sector." }
+    ]
+  },
+  {
+    "pregunta": "Relaciona las estrategias (Columna A) con sus descripciones (Columna B).",
+    "instrucciones": "Arrastra las estrategias de la Columna A para que queden alineadas con su descripción correcta en la Columna B y presiona 'Revisar'.",
+    "conceptos": [
+      { "id": "1", "texto": "Downsizing (Cap. 7)" },
+      { "id": "2", "texto": "Downscoping (Cap. 7)" },
+      { "id": "3", "texto": "Mercados de Ciclo Rápido (Cap. 5)" },
+      { "id": "4", "texto": "Mercados de Ciclo Lento (Cap. 5)" },
+      { "id": "5", "texto": "TQM (Cap. 4)" }
+    ],
+    "definiciones": [
+      { "id": "1", "texto": "Reducción del personal y operaciones para ser más eficiente." },
+      { "id": "2", "texto": "Vender divisiones no relacionadas para concentrarse en el negocio principal." },
+      { "id": "3", "texto": "Las ventajas se copian rápido y cambian constantemente." },
+      { "id": "4", "texto": "Las ventajas competitivas duran mucho tiempo." },
+      { "id": "5", "texto": "Sistema que mejora continuamente la calidad para satisfacer al cliente." }
+    ]
+  }
+]
